@@ -1,11 +1,3 @@
-## Datasnakes-Orthologs
-
-This package is a collection of the scripts related to an Orthologs Project.
-
-## Description
-
-The subdirectories here are used as modules in the Python3 package that we are developing.
-
 ## Installation
 
 Soon we'll be able to `pip install datasnakes-orthologs` via a command line.
