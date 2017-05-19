@@ -1,9 +1,11 @@
-# Welcome to the Datasnakes-Orthologs Project Wiki!
-
-## Datasnakes-Orthologs
+# Welcome to the Datasnakes-Orthologs Wiki!
 
 This package is a collection of the scripts related to an Orthologs Project.
 
-## Description
+## Contents
 
-The subdirectories here are used as modules in the Python3 package that we are developing.
+* [[Install/Setup|Installation & Setup]]
+* [[File/Directory Naming Conventions|Naming Conventions]]
+* [[Contributors|Contributors]]
+* [[Thanks & Inspirations|Thanks]]
+
