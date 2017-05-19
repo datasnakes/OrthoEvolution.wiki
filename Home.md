@@ -5,6 +5,7 @@ This package is a collection of the scripts related to an Orthologs Project.
 ## Contents
 
 * [[Install/Setup|Installation & Setup]]
+* [[Tutorial|Tutorial]]
 * [[File/Directory Naming Conventions|Naming Conventions]]
 * [[Contributors|Contributors]]
 * [[Thanks & Inspirations|Thanks]]
