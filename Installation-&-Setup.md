@@ -1,6 +1,3 @@
-## Installation
-
-
 ### Easy Install
 
 `pip install Datasnakes-Scripts`
