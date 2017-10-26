@@ -12,7 +12,7 @@ You may install this package via pip or by cloning our GitHub repository.
 
 #### Development Code Installation
 
-**WARNING** : This code is actively under development and may not be reliable. Please open an [issue](https://github.com/datasnakes/Datasnakes-Scripts/issues/new) for questions about the development code.
+:warning: **WARNING**: This code is actively under development and may not be reliable. Please open an [issue](https://github.com/datasnakes/Datasnakes-Scripts/issues/new) for questions about the development code.
 
 1.  Download the zip file and unzip it or `git clone -b dev-master https://github.com/datasnakes/Datasnakes-Scripts.git`
 2.  `cd Datasnakes-Scripts`
