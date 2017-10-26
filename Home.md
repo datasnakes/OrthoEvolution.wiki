@@ -16,7 +16,7 @@ functions for our various ortholog inference projects.
 
 ## Wiki Contents
 
-* [[Installation & Setup|Installation & Setup]]
+* [[Install |Install]]
 * [[Tutorial|Tutorial]]
 * [[File/Directory Naming Conventions|Naming Conventions]]
 * [[Contributors|Contributors]]
