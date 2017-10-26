@@ -1,6 +1,4 @@
-Datasnakes Mini-Tutorial
-========================
-Datasnakes has been built with Python 3.6 as a pipeline framework for current
+Datasnakes-Scripts has been built with Python 3.6 as a pipeline framework for current
 (comparative genetics for orthologous genes), and future (RNA-seq) bioinformatic data analysis.
 Currently, this python package is comprised of 4 major modules:
 
