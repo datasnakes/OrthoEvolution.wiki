@@ -1,22 +1,20 @@
-### Easy Install
+PyPi
+====
 
 `pip install Datasnakes-Scripts`
 
-### Development Mode Installation
-1. `git clone http://github.com/datasnakes/Datasnakes-Scripts`
-2. `cd Datasnakes-Scripts`
-3. `pip install -e .`
+GitHub
+======
 
-### Using a virtual environment
+1.  Download the zip file and unzip it or `git clone https://github.com/datasnakes/Datasnakes-Scripts.git`
+2.  `cd Datasnakes-Scripts`
+3.  `pip install .`
 
-In development but working.  To test you'll want to create a virtual environment so that cleanup is easy.
-Using _virtualenv_ with python3 insures that _python_ invokes py3.5 and _python3_ invokes py36.  Invoke python36.
+Development Code
+================
 
-```bash
-$ mkdir project-directory
-$ cd project-directory
-$ virtualenv datasnakes-env --python=python3
-$ source datasnakes-env
-$ pip3 install Datasnakes-Scripts
+**WARNING** : This code is actively under development and may not be reliable. Please create an [issue] for questions about development.
 
-```
+1.  Download the zip file and unzip it or `git clone -b dev-master https://github.com/datasnakes/Datasnakes-Scripts.git`
+2.  `cd Datasnakes-Scripts`
+3.  `pip install .`
