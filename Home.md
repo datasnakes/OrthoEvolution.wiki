@@ -14,7 +14,7 @@ workflow, while the Orthologs module provides access to specific
 functions for our various ortholog inference projects.
 
 
-## Contents
+## Wiki Contents
 
 * [[Installation & Setup|Installation & Setup]]
 * [[Tutorial|Tutorial]]
