@@ -1,4 +1,4 @@
-# Welcome to the Datasnakes-Orthologs Wiki!
+# Welcome to the Datasnakes-Scripts Wiki!
 
 This is an **easy to use** and comprehensive package which aids in the
 **analysis and visualization of comparative genetics** & related
