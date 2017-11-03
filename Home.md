@@ -18,7 +18,6 @@ functions for our various ortholog inference projects.
 
 * [[Install |Install]]
 * [[Tutorial|Tutorial]]
-* [[File/Directory Naming Conventions|Naming Conventions]]
 * [[Contributors|Contributors]]
 * [[Thanks & Inspirations|Thanks]]
 
