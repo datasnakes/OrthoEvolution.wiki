@@ -18,6 +18,6 @@ functions for our various ortholog inference projects.
 
 * [[Install |Install]]
 * [[Tutorial|Tutorial]]
-* [[Contributors|Contributors]]
+* [[Maintainers|Maintainers]]
 * [[Thanks & Inspirations|Thanks]]
 
