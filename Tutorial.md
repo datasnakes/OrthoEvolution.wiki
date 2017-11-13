@@ -1,5 +1,3 @@
-Tutorial
-=============
 Datasnakes-Scripts has been built with Python 3.5 (and up) as a multi-faceted package and pipeline
 framework for comparative genetics in order to infer orthologous genes.
 
