@@ -1,4 +1,4 @@
-## Welcome to the Datasnakes Scripts Wiki!
+## Welcome to the OrthoEvol Wiki!
 
 This is an **easy to use** and comprehensive python package which aids in the
 **analysis and visualization of comparative genetics** & related
