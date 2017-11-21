@@ -1,7 +1,7 @@
-OrthoEvolution has been built with Python 3.5 (and up) as a multi-faceted package and pipeline
+`OrthoEvolution` has been built with Python 3.5 (and up) as a multi-faceted package and pipeline
 framework for comparative genetics in order to infer orthologous genes.
 
-Currently, this python package is comprised of 5 major modules:
+Currently, the `OrthoEvol` python package is comprised of 5 major modules:
 
 1. [Cookies Module](#using-the-cookies-module) - Project structure creation using cookiecutter.
 2. [Manager Module](#using-the-manager-module) - Configuration management as well project deployment.
