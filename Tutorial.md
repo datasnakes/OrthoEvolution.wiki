@@ -9,7 +9,7 @@ Currently, the `OrthoEvol` python package is comprised of 5 major modules:
 4. [Pipeline Module](#using-the-pipeline-module) - Various preconfigured pipelines to be used in orthology inference.
 5. [Tools Module](#using-the-tools-module) - Utilities that aid in ftp downloading, server communication, and reusable everyday functions
 
-When used together, these 4 modules offer a cohesive environment for easily creating,
+When used together, these 5 modules offer a cohesive environment for easily creating,
 managing, and deploying a bioinformatics pipeline for orthologous genes/species.  In the future
 these tools will also be accessible from the command line and from a web application.
 
