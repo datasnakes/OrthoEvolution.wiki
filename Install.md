@@ -2,7 +2,7 @@ You may install this package via pip or by cloning our GitHub repository.
 
 #### PyPi
 
-`pip install ortho-evol`
+`pip install OrthoEvol`
 
 #### GitHub
 
