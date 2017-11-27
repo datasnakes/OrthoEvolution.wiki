@@ -10,6 +10,10 @@ You may install this package via pip or by cloning our GitHub repository.
 2.  `cd OrthoEvolution`
 3.  `pip install .`
 
+_or_
+
+`pip install git+https://github.com/datasnakes/OrthoEvolution.git`
+
 #### Development Code Installation
 
 :warning: **WARNING**: This code is actively under development and may not be reliable. Please open an [issue](https://github.com/datasnakes/OrthoEvolution/issues/new) for questions about the development code.
