@@ -10,9 +10,8 @@ You may install this package via pip or by cloning our GitHub repository.
 2.  `cd OrthoEvolution`
 3.  `pip install .`
 
-_or_
-
-`pip install git+https://github.com/datasnakes/OrthoEvolution.git`
+Alternatively, you can perform the following:
+1. `pip install git+https://github.com/datasnakes/OrthoEvolution.git`
 
 #### Development Code Installation
 
